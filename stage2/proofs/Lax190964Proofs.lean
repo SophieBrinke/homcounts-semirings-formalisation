@@ -1,0 +1,15 @@
+import Lax190964Proofs.PrimeIdealTheorem
+import Lax190964Proofs.LatticeHomEquivalence
+import Lax190964Proofs.LinearExtensions
+import Lax190964Proofs.Monotonicity
+import Lax190964Proofs.PatternDependencies
+import Lax190964Proofs.EasyDirection
+import Lax190964Proofs.RightInversePreservation
+import Lax190964Proofs.QueryAlgorithmPreservation
+import Lax190964Proofs.LatticeWeakPreservation
+import Lax190964Proofs.BooleanToNatTransfer
+import Lax190964Proofs.WeakClosureCounterexample
+import Lax190964Proofs.StrongSemiringCounterexample
+import Lax190964Proofs.StrongClosureCharacterisation
+import Lax190964Proofs.WeakClosureNotAutomatic
+import Lax190964Proofs.LatticePreservation

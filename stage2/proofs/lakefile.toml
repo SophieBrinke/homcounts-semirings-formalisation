@@ -1,0 +1,21 @@
+name = "Lax190964Proofs"
+defaultTargets = ["Lax190964Proofs"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "db584cd6d46c92f209a44c0f1c829460d327499d"
+
+[[require]]
+name = "Lax190964"
+path = "../concepts"
+
+[[require]]
+name = "Lax382186"
+path = "../../stage1/concepts"
+
+[[lean_lib]]
+name = "Lax190964Proofs"

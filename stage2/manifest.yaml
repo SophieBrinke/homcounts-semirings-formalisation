@@ -1,0 +1,13 @@
+specVersion: "1"
+id: lax-190964
+leanVersion: "v4.33.0"
+mathlibVersion: "db584cd6d46c92f209a44c0f1c829460d327499d"
+title: "Weighted Homomorphism Counts and Semiring Semantics: What Makes a Count Count? (Stage 2: Preservation of Query Algorithms)"
+authors:
+  - name: Sophie Brinke
+    orcid: "0009-0005-2865-0069"
+  - name: Anuj Dawar
+    orcid: "0000-0003-4014-8248"
+  - name: Benedikt Pago
+    orcid: "0000-0001-6377-1230"
+bibEntries: []
