@@ -2,7 +2,8 @@ specVersion: "1"
 id: lax-382186
 leanVersion: "v4.33.0"
 mathlibVersion: "db584cd6d46c92f209a44c0f1c829460d327499d"
-title: "Weighted Homomorphism Counts and Semiring Semantics: What Makes a Count Count? (Stage 1)"
+title: "Weighted Homomorphism Counts and Semiring Semantics: What Makes a Count
+  Count? (Stage 1)"
 authors:
   - name: Sophie Brinke
     orcid: "0009-0005-2865-0069"
@@ -11,3 +12,6 @@ authors:
   - name: Benedikt Pago
     orcid: "0000-0001-6377-1230"
 bibEntries: []
+issue:
+  repositoryId: 1320232165
+  number: 274
