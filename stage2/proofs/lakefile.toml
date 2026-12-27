@@ -15,7 +15,9 @@ path = "../concepts"
 
 [[require]]
 name = "Lax382186"
-path = "../../stage1/concepts"
+git = "https://github.com/SophieBrinke/homcounts-semirings-formalisation"
+rev = "33d755449ca912a6c147b94ad34a91014911beff"
+subDir = "stage1/concepts"
 
 [[lean_lib]]
 name = "Lax190964Proofs"
