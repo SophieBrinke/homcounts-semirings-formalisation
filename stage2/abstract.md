@@ -1,1 +1,5 @@
-TODO: describe this submission.
+We develop the theory of graph homomorphism counting and homomorphism indistinguishability over arbitrary commutative semirings. Up to now, most of the work connecting logic and homomorphism counting has focused on unweighted graphs and evaluation of homomorphism counts in either the Boolean semiring or in the natural numbers. Generalisations of this framework to other semirings and to weighted graphs have been called for several times, for instance by (Grohe, LICS 2020), (Atserias, Kolaitis & Wu, LICS 2021), and (ten Cate, Dalmau, Kolaitis & Wu, ICDT 2024).
+
+We establish a general preservation theorem for homomorphism query algorithms, showing that query algorithms over "strong" semirings, which can count, can be reduced to query algorithms over weaker non-counting semirings, whenever the recognised graph class satisfies suitable closure properties. This generalises the main result of (ten Cate, Dalmau, Kolaitis & Wu, ICDT 2024) beyond the semirings $\mathbb N$ and $\mathbb B$.
+
+This submission formalises Section 6 of the paper, including the results cited there. It builds on the companion submission lax-382186, which formalises Sections 2–5 and Appendices A–D.
